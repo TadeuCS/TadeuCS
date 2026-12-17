@@ -112,12 +112,12 @@ Tudo rodou localmente, com ferramentas em containers descartáveis. Os números 
 | Projeto | Rodou | Não rodou |
 | --- | --- | --- |
 | 1 | Testes shell (hook, `harness-sync`, plugin, publicação em dry-run), vitest e `tsc` do MCP, `docker compose config`, gitleaks, actionlint | SonarQube, `compose up` (Nexus/SonarQube), pipeline real |
-| 2 | `mvn verify` (130 testes, JaCoCo 95,9%), dashboard (72 testes), testes de infra (44), smoke contra servidor fake, `compose config`, actionlint, zizmor, gitleaks | SonarQube, `compose up` e e2e, build de imagens, Semgrep, osv-scanner |
-| 3 | JUnit e JaCoCo no worker, pytest no engine, vitest no portal, testes de infra do compose (40), `compose config`, gitleaks | SonarQube, `compose up` e e2e (Postgres, Redis, SQS, LocalStack), osv-scanner, Semgrep |
-| 4 | Vitest por módulo com cobertura, testes de infra (93), scripts de deploy e GitOps com testes, smoke contra servidor fake, `compose config`, gitleaks, osv-scanner | SonarQube, `compose up`, Lambda real no LocalStack, ArgoCD/KEDA/Knative em cluster |
-| 5 | Testes dos workflows n8n, renderer e stubs com cobertura, testes de infra (73), scripts, `compose config`, gitleaks | SonarQube, `compose up`, n8n real executando os workflows, Kroki |
+| 2 | `mvn verify` (130 testes, JaCoCo 95,9%), dashboard (72 testes), testes de infra, smoke contra servidor fake, `compose config`, actionlint, zizmor, gitleaks | SonarQube, `compose up` e e2e, build de imagens, Semgrep, osv-scanner |
+| 3 | JUnit e JaCoCo no worker, pytest no engine, vitest no portal, testes de infra do compose, `compose config`, gitleaks | SonarQube, `compose up` e e2e (Postgres, Redis, SQS, LocalStack), osv-scanner, Semgrep |
+| 4 | Vitest por módulo com cobertura, testes de infra, scripts de deploy e GitOps com testes, smoke contra servidor fake, `compose config`, gitleaks, osv-scanner | SonarQube, `compose up`, Lambda real no LocalStack, ArgoCD/KEDA/Knative em cluster |
+| 5 | Testes dos workflows n8n, renderer e stubs com cobertura, testes de infra, scripts, `compose config`, gitleaks | SonarQube, `compose up`, n8n real executando os workflows, Kroki |
 
-Cada projeto também passou por **revisão independente** feita por um agente distinto de quem implementou. Resultados e pendências estão no relatório de auditoria do portfólio. Os repositórios não foram publicados.
+Cada projeto também passou por **revisão independente** feita por um agente distinto de quem implementou. Resultados e pendências constam no README e nos ADRs de cada repositório. Os repositórios não foram publicados.
 
 ---
 
